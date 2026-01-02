@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talking Cute Rabbit - Download Now!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #ff69b4; --secondary: #8b5cf6; --accent: #fbbf24;
+            --bg-gradient: linear-gradient(135deg, #fff0f5 0%, #e6e6fa 100%);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Fredoka', sans-serif; background: var(--bg-gradient); color: #4a4a4a; overflow-x: hidden; }
+        
+        /* Navbar */
+        .navbar { padding: 20px; display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--secondary); display: flex; align-items: center; gap: 10px; }
+        .logo i { color: var(--primary); }
+
+        /* Hero Section */
+        .hero { text-align: center; padding: 60px 20px; max-width: 800px; margin: 0 auto; }
+        
+        /* অ্যানিমেটেড আইকন */
+        .app-icon {
+            width: 180px; height: 180px; border-radius: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15); margin-bottom: 30px;
+            border: 5px solid white;
+            animation: float 3s ease-in-out infinite;
+            background-image: url('icon.png'); /* তোমার আইকন ফাইলের নাম যেন icon.png হয় */
+            background-size: cover; background-position: center;
+            background-color: #ddd;
+        }
+
+        h1 { font-size: 3rem; color: var(--secondary); margin-bottom: 15px; line-height: 1.2; }
+        h1 span { color: var(--primary); }
+        p.subtitle { font-size: 1.2rem; color: #666; margin-bottom: 40px; }
+
+        /* Download Buttons */
+        .btn-container { display: flex; flex-direction: column; gap: 15px; align-items: center; }
+        .btn { display: inline-flex; align-items: center; gap: 12px; padding: 15px 40px; font-size: 1.2rem; font-weight: 600; color: white; background: linear-gradient(to right, var(--primary), #ff1493); border-radius: 50px; text-decoration: none; box-shadow: 0 10px 20px rgba(255, 105, 180, 0.4); transition: transform 0.2s, box-shadow 0.2s; width: 80%; max-width: 350px; justify-content: center; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(255, 105, 180, 0.6); }
+        .btn.secondary { background: linear-gradient(to right, var(--secondary), #7c3aed); box-shadow: 0 10px 20px rgba(139, 92, 246, 0.4); }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px; background: white; margin-top: 40px; border-top-left-radius: 50px; border-top-right-radius: 50px; }
+        .footer-links a { color: var(--secondary); text-decoration: none; margin: 0 10px; font-weight: 600; }
+
+        /* Animations */
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        
+        /* Responsive */
+        @media (max-width: 600px) { h1 { font-size: 2.2rem; } .btn { width: 100%; } }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar"> <div class="logo"><i class="fas fa-paw"></i> Talking Rabbit</div> </nav>
+
+    <section class="hero">
+        <center>
+            <div class="app-icon"></div> 
+        </center>
+        
+        <h1>Your New Best <br><span>Bunny Friend!</span> 🐰</h1>
+        <p class="subtitle">Talk, laugh, dance, and play with the cutest rabbit on your phone. Perfect for kids!</p>
+
+        <div class="btn-container">
+            <a href="https://www.mediafire.com/file/bxn1obpz3xay7pt/app3871136-w0u2rb.apk/file" class="btn">
+                <i class="fab fa-android"></i> Download APK
+            </a>
+
+            <a href="#" class="btn secondary">
+                <i class="fas fa-store"></i> Indus App Store
+            </a>
+        </div>
+    </section>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:40px 20px; max-width:1000px; margin:0 auto;">
+        <div style="background:white; padding:20px; border-radius:20px; width:280px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
+            <div style="font-size:40px; margin-bottom:10px;">🎤</div>
+            <h3>Talk & Listen</h3>
+            <p>He repeats what you say!</p>
+        </div>
+        <div style="background:white; padding:20px; border-radius:20px; width:280px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.05);">
+            <div style="font-size:40px; margin-bottom:10px;">😂</div>
+            <h3>Laugh Mode</h3>
+            <p>Tickle him to see him laugh.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Talking Cute Rabbit.</p>
+        <br>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+        </div>
+    </footer>
+
+</body>
+</html>
